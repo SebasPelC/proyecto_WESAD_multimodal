@@ -1,0 +1,7 @@
+algoritmo,config,f1_nuestro,acc_nuestra,f1_paper_mismo_alg,acc_paper_mismo_alg,dif_f1_mismo_alg_pts,dif_acc_mismo_alg_pts,dif_f1_mejor_paper_pts,dif_acc_mejor_paper_pts
+adaboost,oficial,90.39,91.84,87.11,89.76,3.28,2.08,-1.08,-1.28
+adaboost,fija,91.53,92.83,87.11,89.76,4.42,3.07,0.06,-0.29
+rf,oficial,91.86,93.21,90.44,92.01,1.42,1.2,0.39,0.09
+rf,fija,87.36,88.92,90.44,92.01,-3.08,-3.09,-4.11,-4.2
+lda,oficial,94.32,95.35,91.47,93.12,2.85,2.23,2.85,2.23
+lda,fija,93.9,94.96,91.47,93.12,2.43,1.84,2.43,1.84

@@ -1,0 +1,7 @@
+# Probado con Python 3.14.7 (Windows 10, 64 bits)
+streamlit==1.67.0
+pandas==3.1.1
+numpy==2.5.5
+pyarrow==26.0.1
+plotly==7.1.0
+scipy==1.18.1

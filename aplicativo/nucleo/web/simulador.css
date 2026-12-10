@@ -1,0 +1,199 @@
+/* Estilos del componente del simulador (dentro de su propia raíz: no afectan al resto de la app) */
+.simulador {
+  font-family: inherit;
+  color: #173e45;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.barra {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.barra button {
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 0.7rem;
+  padding: 0.45rem 1.1rem;
+  cursor: pointer;
+  border: 1px solid #d3e3dc;
+  background: #ffffff;
+  color: #173e45;
+  transition: background 140ms ease, border-color 140ms ease;
+}
+.barra button:hover {
+  border-color: #0e7979;
+  color: #0e7979;
+}
+.barra button.reproducir {
+  background: #0e7979;
+  border-color: #0e7979;
+  color: #ffffff;
+  min-width: 8.5rem;
+}
+.barra button.reproducir:hover {
+  background: #0b6666;
+  color: #ffffff;
+}
+.barra button.reproducir.activo {
+  background: #145767;
+}
+.estado {
+  margin-left: auto;
+  font-size: 1rem;
+}
+.lienzo {
+  background: #ffffff;
+  border: 1px solid #d3e3dc;
+  border-radius: var(--radio-recuadro, 16px);
+  padding: var(--relleno-recuadro, 1.1rem 1.3rem);
+}
+.leyenda {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.1rem 0.2rem 0.2rem 0.2rem;
+}
+.leyenda span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.leyenda .nota-curva {
+  font-weight: 450;
+  color: #4f6f73;
+  margin-left: auto;
+}
+.grafica {
+  width: 100%;
+  min-height: 320px;
+}
+.grafica svg {
+  display: block;
+  font-family: inherit;
+}
+.grafica text {
+  fill: #173e45;
+}
+.grafica .tick {
+  font-size: 12px;
+  fill: #4f6f73;
+}
+.grafica .eje {
+  font-size: 13px;
+}
+.grafica .cond {
+  font-size: 13px;
+  font-weight: 700;
+}
+.grafica .cond.estres {
+  fill: #e5533f;
+}
+.rotulo {
+  margin: 0.2rem 0 0.5rem 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0e7979;
+}
+.nota {
+  margin: 0.5rem 0 0 0;
+  text-align: justify;
+  hyphens: auto;
+  font-size: 0.85rem;
+  color: #4f6f73;
+}
+.fila-contador {
+  display: grid;
+  grid-template-columns: 11rem repeat(3, 1fr);
+  gap: 0.6rem;
+  align-items: stretch;
+  margin-bottom: 0.5rem;
+}
+.fila-contador .modelo {
+  margin: 0;
+  font-weight: 700;
+  align-self: center;
+  padding-left: 0.6rem;
+  border-left: 5px solid var(--color);
+}
+.caja {
+  background: #ffffff;
+  border: 1px solid #d3e3dc;
+  border-radius: 12px;
+  padding: var(--relleno-celda, 0.7rem 0.85rem);
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+.caja .titulo {
+  font-size: 0.85rem;
+  color: #4f6f73;
+}
+.caja b {
+  font-size: 1.6rem;
+  font-weight: 750;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.caja small {
+  font-size: 0.75rem;
+  color: #4f6f73;
+  min-height: 1em;
+}
+.matrices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+}
+.matriz {
+  background: #ffffff;
+  border: 1px solid #d3e3dc;
+  border-top: 5px solid var(--color);
+  border-radius: var(--radio-recuadro, 16px);
+  padding: var(--relleno-recuadro, 1.1rem 1.3rem);
+}
+.matriz p {
+  margin: 0 0 0.5rem 0;
+  font-weight: 700;
+}
+.rejilla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+}
+.celda {
+  border-radius: 12px;
+  padding: var(--relleno-celda, 0.7rem 0.85rem);
+  line-height: 1.2;
+}
+.celda b {
+  display: block;
+  font-size: 1.3rem;
+}
+.celda span {
+  display: block;
+  font-size: 0.85rem;
+}
+.celda small {
+  display: block;
+  font-size: 0.75rem;
+  color: #4f6f73;
+  margin-top: 0.15rem;
+}
+.celda.ok {
+  background: #e3f1ec;
+}
+.celda.falla {
+  background: #fbe9e5;
+}
+[hidden] {
+  display: none !important;
+}

@@ -1,0 +1,4 @@
+algoritmo,n_sujetos,n_semillas,spearman_medio_entre_semillas,spearman_min_entre_semillas,top5_comun_a_todas_las_semillas,err_aditividad_max,dif_determinismo_max,frac_p_saturada_media,ventanas_explicadas_por_sujeto_semilla
+adaboost,15,5,0.9018548387096775,0.8185483870967744,chest_scr_mean;chest_scr_min;ecg_mean_hr_bpm;ecg_mean_rr_ms,0.0008006620786557561,0.0,,812.9333333333333
+rf,15,5,0.979193548387097,0.9600806451612904,chest_scr_mean;chest_scr_min;chest_scr_peak_count;ecg_mean_hr_bpm;ecg_mean_rr_ms,0.011019456250901172,0.0,0.18043299313310687,812.9333333333333
+lda,15,5,0.978185483870968,0.9681451612903226,chest_scr_peak_count;ecg_mean_hr_bpm;ecg_rmssd_ms;ecg_sdnn_ms,1.362747426014721e-07,0.0,,812.9333333333333

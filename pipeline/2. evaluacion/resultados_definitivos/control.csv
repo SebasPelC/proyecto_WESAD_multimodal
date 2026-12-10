@@ -1,0 +1,30 @@
+control,valor,esperado,estado,detalle
+md5_tabla,b1c67baa45c6100e64c536f697ae42cc,b1c67baa45c6100e64c536f697ae42cc,OK,
+tabla_forma,"(121852, 35)","(121852, 35)",OK,
+tabla_conteo_etiquetas,"{1: 66859, 2: 36279, 3: 18714}","{1: 66859, 2: 36279, 3: 18714}",OK,
+tabla_sujetos_en_orden_loso,"S10,S11,S13,S14,S15,S16,S17,S2,S3,S4,S5,S6,S7,S8,S9","S10,S11,S13,S14,S15,S16,S17,S2,S3,S4,S5,S6,S7,S8,S9",OK,
+tabla_columnas_predictoras,31 en orden de tabla,31 esperadas,OK,
+tabla_columnas_no_predictoras,"sujeto,t_inicio,etiqueta,pureza","sujeto,t_inicio,etiqueta,pureza",OK,
+tabla_nan_en_predictoras,0,0,OK,
+tabla_duplicados_sujeto_t_inicio,0,0,OK,
+tabla_loso_estricto,ningún sujeto de prueba en su entrenamiento,nunca,OK,
+reproduccion_doc21_adaboost_fija,"{""accuracy"": 0.9283, ""f1_macro"": 0.9153, ""recall_estres"": 0.9011, ""auc_roc"": 0.9755}","{""accuracy"": 0.9283, ""f1_macro"": 0.9153, ""recall_estres"": 0.9011, ""auc_roc"": 0.9755}",OK,tolerancia 0.003
+determinismo_adaboost_candidato0_anidado_vs_fija,0.00e+00,0,OK,el candidato 0 reentrenado en la fase 3 debe dar exactamente las mismas probabilidades
+determinismo_rf_candidato0_anidado_vs_fija,0.00e+00,0,OK,el candidato 0 reentrenado en la fase 3 debe dar exactamente las mismas probabilidades
+determinismo_lda_candidato0_anidado_vs_fija,0.00e+00,0,OK,el candidato 0 reentrenado en la fase 3 debe dar exactamente las mismas probabilidades
+cobertura_ventanas_prueba,0,0,OK,"ventanas sin predicción, sumadas en 19 configuraciones (cada ventana se predice exactamente una vez por semilla)"
+coherencia_prediccion_vs_p,0,0,OK,predicción = (p > 0.5) en los 9 modelos: las probabilidades guardadas bastan para reanalizar
+cpu_unica_en_todas_las_tareas,Intel(R) Xeon(R) CPU @ 2.20GHz,un solo modelo de CPU,OK,"si hubo sesiones en CPU distintas, la igualdad exacta entre ramas puede romperse por redondeo (efecto medido ~0.001 de F1); los resultados siguen siendo válidos, pero se declara"
+huellas_iguales_en_todas_las_ramas,675/675,675/675,OK,mismas filas de entrenamiento y prueba por pliegue y semilla en los 3 algoritmos
+sujeto_semilla_con_prediccion_constante,0,informativo,NO EVALUABLE,en esos casos MCC = 0 por definición de scikit-learn
+reproduccion_solo_tiempo_t_segundos_prof3_f1,0.9571,0.9571,OK,"control_tiempo.py (doc 19); es una línea base, no un modelo"
+reproduccion_solo_tiempo_t_fraccion_sesion_prof3_f1,0.8354,0.8354,OK,"control_tiempo.py (doc 19); es una línea base, no un modelo"
+shap_aditividad_adaboost,8.01e-04,~0 (< 1e-2),OK,base + suma(SHAP) = salida explicada
+shap_determinismo_adaboost,0.00e+00,0,OK,el modelo reentrenado para SHAP = el de la fase 3
+shap_aditividad_rf,1.10e-02,~0 (< 1e-2),FALLA,base + suma(SHAP) = salida explicada
+shap_determinismo_rf,0.00e+00,0,OK,el modelo reentrenado para SHAP = el de la fase 3
+shap_rf_fraccion_p_0_o_1,0.180,informativo,NO EVALUABLE,ventanas explicadas con P(estrés) cruda exactamente 0 o 1; el suavizado (p·300+0.5)/301 acota su log-odds en ±6.4 sin crear zonas planas
+shap_aditividad_lda,1.36e-07,~0 (< 1e-2),OK,base + suma(SHAP) = salida explicada
+shap_determinismo_lda,0.00e+00,0,OK,el modelo reentrenado para SHAP = el de la fase 3
+script_igual_al_preregistro,60729f885bdbf075fdcf404fdb9579d6,60729f885bdbf075fdcf404fdb9579d6,OK,
+versiones_vs_referencia,iguales,iguales,OK,solo advertencia; el control de reproducción es el que decide

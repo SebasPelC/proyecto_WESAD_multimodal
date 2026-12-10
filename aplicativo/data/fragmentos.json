@@ -1,0 +1,33 @@
+{
+  "ECG": {
+    "sujeto": "S13",
+    "inicio_s": 3320.907142857143,
+    "fin_s": 3330.907142857143,
+    "etiqueta": 2,
+    "condicion": "Estrés",
+    "diferencia_relativa": 0.4764,
+    "fs_procesada": 100,
+    "fs_original": 700
+  },
+  "EDA": {
+    "sujeto": "S10",
+    "inicio_s": 482.8571428571429,
+    "fin_s": 602.8571428571429,
+    "etiqueta": 1,
+    "condicion": "Reposo",
+    "diferencia_relativa": 9.4064,
+    "fs_procesada": 10,
+    "fs_original": 700
+  },
+  "RESP": {
+    "sujeto": "S3",
+    "inicio_s": 2513.8542857142857,
+    "fin_s": 2633.8542857142857,
+    "etiqueta": 2,
+    "condicion": "Estrés",
+    "diferencia_relativa": 0.3367,
+    "fs_procesada": 10,
+    "fs_original": 700
+  },
+  "criterio": "Máxima energía de (cruda − filtrada) relativa a la filtrada, en reposo o estrés, descartando tramos con dispersión > 3.0 × la mediana del participante; duraciones {'ECG': 10.0, 'EDA': 120.0, 'RESP': 120.0}"
+}

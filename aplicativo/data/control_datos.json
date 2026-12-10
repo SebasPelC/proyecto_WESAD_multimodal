@@ -1,0 +1,12 @@
+{
+  "preparado": "2026-11-22T19:51:02",
+  "tabla_31": {
+    "ruta": "pipeline/tabla_comun/EDA_ECG_RESP_pecho_fusion_sin_scl.csv",
+    "md5": "b1c67baa45c6100e64c536f697ae42cc",
+    "filas": 121852
+  },
+  "predicciones": {
+    "filas": 121852,
+    "sujetos": 15
+  }
+}

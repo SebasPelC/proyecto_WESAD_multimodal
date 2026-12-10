@@ -1,0 +1,10 @@
+# Pipeline de características, fusión y evaluación (versiones de la corrida oficial, Python 3.13)
+numpy==2.1.3
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.6.1
+joblib==1.6.0
+shap==0.52.0
+matplotlib
+cvxEDA
+# El aplicativo tiene sus propias dependencias en aplicativo/requirements.txt

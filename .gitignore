@@ -1,0 +1,19 @@
+# Datos crudos de WESAD (se descargan aparte, ver datos/README.md)
+datos/WESAD/
+
+# Tabla común descomprimida (en el repositorio va comprimida)
+pipeline/tabla_comun/*.csv
+
+# Salidas de nuevas corridas
+resultados_reproduccion/
+
+# Entornos y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

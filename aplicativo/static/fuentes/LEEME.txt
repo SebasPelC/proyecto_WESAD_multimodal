@@ -1,0 +1,4 @@
+Inter (fuente variable, pesos 400-800, subconjunto latino), de Rasmus Andersson.
+Licencia: SIL Open Font License 1.1 (https://openfontlicense.org).
+Archivo obtenido de Google Fonts (fonts.gstatic.com) el 22 de noviembre de 2026
+para servirlo localmente, sin depender de internet.

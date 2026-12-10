@@ -1,0 +1,35 @@
+[
+  {
+    "inicio": "2026-11-21T00:16:49",
+    "md5_script": "60729f885bdbf075fdcf404fdb9579d6",
+    "argumentos": {
+      "tabla": "/kaggle/input/datasets/sebastianpelaezchica/eda-loso/EDA_ECG_RESP_pecho_fusion_sin_scl.csv",
+      "salida": "/kaggle/working/resultados_definitivos",
+      "procesos": 4,
+      "fases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "prueba": false,
+      "sujeto_prueba": "S2",
+      "limite_horas": 11.0,
+      "reanudar_desde": null,
+      "aceptar_cambio_script": false
+    },
+    "versiones": {
+      "python": "3.13.18",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.6.1",
+      "joblib": "1.6.0",
+      "scipy": "1.16.3",
+      "shap": "0.52.0"
+    },
+    "maquina": "54e60c872a4e",
+    "cpu": 4
+  }
+]

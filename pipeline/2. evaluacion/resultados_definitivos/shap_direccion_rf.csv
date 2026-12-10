@@ -1,0 +1,32 @@
+caracteristica,algoritmo,rho_mediana,n_sujetos,frac_sujetos_rho_positivo,grupo,lectura
+ecg_mean_hr_bpm,rf,0.8362176744541828,15,1.0,ECG,valor alto -> mas estres
+ecg_mean_rr_ms,rf,-0.8307590917969235,15,0.0,ECG,valor alto -> menos estres
+chest_scr_mean,rf,0.7660040907400215,15,1.0,EDA_pecho,valor alto -> mas estres
+chest_scr_min,rf,0.7504526839730005,15,1.0,EDA_pecho,valor alto -> mas estres
+chest_scr_peak_count,rf,0.7451079789259114,15,1.0,EDA_pecho,valor alto -> mas estres
+chest_scr_std,rf,0.7694449978171599,15,1.0,EDA_pecho,valor alto -> mas estres
+resp_exhalacion_std,rf,0.8314944602163805,15,1.0,RESP,valor alto -> mas estres
+resp_exhalacion_media,rf,0.8551661873852111,15,1.0,RESP,valor alto -> mas estres
+chest_scr_peak_mean_amp,rf,0.7660370186793533,15,1.0,EDA_pecho,valor alto -> mas estres
+resp_duracion_ciclo_media,rf,0.8380590257500414,15,1.0,RESP,valor alto -> mas estres
+resp_duracion_ciclo_std,rf,0.8180250837902296,15,1.0,RESP,valor alto -> mas estres
+chest_eda_spectral_power_low,rf,0.804806292838001,15,1.0,EDA_pecho,valor alto -> mas estres
+resp_n_ciclos,rf,-0.7939445002478789,15,0.0,RESP,valor alto -> menos estres
+resp_IE_std,rf,0.880872229918042,15,1.0,RESP,valor alto -> mas estres
+resp_tasa_media,rf,-0.8466693718349103,15,0.0,RESP,valor alto -> menos estres
+ecg_std_hr_bpm,rf,0.8569279313252733,15,1.0,ECG,valor alto -> mas estres
+resp_stretch_media,rf,0.7718406295641135,15,1.0,RESP,valor alto -> mas estres
+resp_volumen_rel_media,rf,0.8137676816830739,15,1.0,RESP,valor alto -> mas estres
+resp_tasa_std,rf,0.8110526086523753,15,1.0,RESP,valor alto -> mas estres
+resp_inhalacion_media,rf,0.6804486871112094,15,1.0,RESP,valor alto -> mas estres
+resp_inhalacion_std,rf,0.8199087201515938,15,1.0,RESP,valor alto -> mas estres
+resp_volumen_rel_std,rf,0.7775937343319317,15,0.9333333333333333,RESP,valor alto -> mas estres
+resp_stretch_std,rf,0.8269614368420798,15,0.9333333333333333,RESP,valor alto -> mas estres
+ecg_rmssd_ms,rf,0.1571033820353318,15,0.6666666666666666,ECG,sin direccion clara
+resp_IE_media,rf,-0.14469905834929012,15,0.06666666666666667,RESP,sin direccion clara
+ecg_nn50,rf,0.26501403092440734,15,0.7333333333333333,ECG,valor alto -> mas estres
+ecg_pnn50,rf,-0.5508276367204753,13,0.23076923076923078,ECG,valor alto -> menos estres
+ecg_LF,rf,-0.9014920913066301,15,0.0,ECG,valor alto -> menos estres
+ecg_LF_HF,rf,-0.8619462315695117,15,0.0,ECG,valor alto -> menos estres
+ecg_sdnn_ms,rf,-0.562746240514785,15,0.13333333333333333,ECG,valor alto -> menos estres
+ecg_HF,rf,0.0793677309200119,15,0.6,ECG,sin direccion clara

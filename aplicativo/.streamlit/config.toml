@@ -1,0 +1,33 @@
+# Configuración del aplicativo. Tema claro institucional: no cambiar los colores base.
+
+[server]
+address = "localhost"
+headless = true
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#0e7979"
+backgroundColor = "#f4f8f5"
+secondaryBackgroundColor = "#eaf4ef"
+textColor = "#173e45"
+borderColor = "#d3e3dc"
+linkColor = "#0e7979"
+font = "Inter, sans-serif"
+headingFont = "Inter, sans-serif"
+baseRadius = "0.7rem"
+headingFontWeights = [700, 700, 650, 600, 600, 600]
+headingFontSizes = ["2.3rem", "1.75rem", "1.35rem", "1.1rem", "1rem", "0.9rem"]
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fuentes/Inter-variable-latin.woff2"
+weight = "400 800"
+style = "normal"

@@ -1,0 +1,55 @@
+algoritmo,id_candidato,es_fija,hiperparametros,p_n_estimators,p_learning_rate,p_max_depth,p_min_samples_split,p_alfa,p_min_samples_leaf,p_max_features,p_class_weight,p_max_samples,p_solver,p_shrinkage,p_priors
+adaboost,0,True,"{""n_estimators"": 100, ""learning_rate"": 1.0, ""max_depth"": null, ""min_samples_split"": 20, ""alfa"": 1.0}",100.0,1.0,,20.0,1.0,,,,,,,
+adaboost,1,False,"{""n_estimators"": 50, ""learning_rate"": 0.5, ""max_depth"": 1, ""min_samples_split"": 20, ""alfa"": 0.0}",50.0,0.5,1.0,20.0,0.0,,,,,,,
+adaboost,2,False,"{""n_estimators"": 50, ""learning_rate"": 0.5, ""max_depth"": 1, ""min_samples_split"": 20, ""alfa"": 0.5}",50.0,0.5,1.0,20.0,0.5,,,,,,,
+adaboost,3,False,"{""n_estimators"": 50, ""learning_rate"": 0.5, ""max_depth"": 1, ""min_samples_split"": 50, ""alfa"": 0.0}",50.0,0.5,1.0,50.0,0.0,,,,,,,
+adaboost,4,False,"{""n_estimators"": 50, ""learning_rate"": 0.5, ""max_depth"": 3, ""min_samples_split"": 50, ""alfa"": 0.5}",50.0,0.5,3.0,50.0,0.5,,,,,,,
+adaboost,5,False,"{""n_estimators"": 50, ""learning_rate"": 1.0, ""max_depth"": 2, ""min_samples_split"": 50, ""alfa"": 1.0}",50.0,1.0,2.0,50.0,1.0,,,,,,,
+adaboost,6,False,"{""n_estimators"": 100, ""learning_rate"": 1.0, ""max_depth"": 1, ""min_samples_split"": 20, ""alfa"": 0.5}",100.0,1.0,1.0,20.0,0.5,,,,,,,
+adaboost,7,False,"{""n_estimators"": 100, ""learning_rate"": 1.0, ""max_depth"": 1, ""min_samples_split"": 20, ""alfa"": 1.5}",100.0,1.0,1.0,20.0,1.5,,,,,,,
+adaboost,8,False,"{""n_estimators"": 200, ""learning_rate"": 0.1, ""max_depth"": 1, ""min_samples_split"": 50, ""alfa"": 0.5}",200.0,0.1,1.0,50.0,0.5,,,,,,,
+adaboost,9,False,"{""n_estimators"": 200, ""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_split"": 20, ""alfa"": 0.0}",200.0,0.1,2.0,20.0,0.0,,,,,,,
+adaboost,10,False,"{""n_estimators"": 200, ""learning_rate"": 0.5, ""max_depth"": 5, ""min_samples_split"": 20, ""alfa"": 0.0}",200.0,0.5,5.0,20.0,0.0,,,,,,,
+adaboost,11,False,"{""n_estimators"": 200, ""learning_rate"": 1.0, ""max_depth"": 1, ""min_samples_split"": 50, ""alfa"": 1.5}",200.0,1.0,1.0,50.0,1.5,,,,,,,
+adaboost,12,False,"{""n_estimators"": 200, ""learning_rate"": 1.0, ""max_depth"": 3, ""min_samples_split"": 50, ""alfa"": 0.5}",200.0,1.0,3.0,50.0,0.5,,,,,,,
+adaboost,13,False,"{""n_estimators"": 200, ""learning_rate"": 1.0, ""max_depth"": 5, ""min_samples_split"": 50, ""alfa"": 0.5}",200.0,1.0,5.0,50.0,0.5,,,,,,,
+adaboost,14,False,"{""n_estimators"": 200, ""learning_rate"": 1.0, ""max_depth"": null, ""min_samples_split"": 50, ""alfa"": 1.0}",200.0,1.0,,50.0,1.0,,,,,,,
+adaboost,15,False,"{""n_estimators"": 400, ""learning_rate"": 0.1, ""max_depth"": 1, ""min_samples_split"": 20, ""alfa"": 0.5}",400.0,0.1,1.0,20.0,0.5,,,,,,,
+adaboost,16,False,"{""n_estimators"": 400, ""learning_rate"": 0.1, ""max_depth"": 2, ""min_samples_split"": 50, ""alfa"": 1.5}",400.0,0.1,2.0,50.0,1.5,,,,,,,
+adaboost,17,False,"{""n_estimators"": 400, ""learning_rate"": 0.5, ""max_depth"": 1, ""min_samples_split"": 20, ""alfa"": 0.5}",400.0,0.5,1.0,20.0,0.5,,,,,,,
+adaboost,18,False,"{""n_estimators"": 400, ""learning_rate"": 0.5, ""max_depth"": 1, ""min_samples_split"": 20, ""alfa"": 1.5}",400.0,0.5,1.0,20.0,1.5,,,,,,,
+adaboost,19,False,"{""n_estimators"": 400, ""learning_rate"": 1.0, ""max_depth"": 3, ""min_samples_split"": 50, ""alfa"": 0.5}",400.0,1.0,3.0,50.0,0.5,,,,,,,
+rf,0,True,"{""max_depth"": 20, ""min_samples_leaf"": 50, ""max_features"": ""log2"", ""class_weight"": ""balanced"", ""max_samples"": 0.5}",,,20.0,,,50.0,log2,balanced,0.5,,,
+rf,1,False,"{""max_depth"": null, ""min_samples_leaf"": 5, ""max_features"": ""sqrt"", ""class_weight"": null, ""max_samples"": 0.3}",,,,,,5.0,sqrt,,0.3,,,
+rf,2,False,"{""max_depth"": null, ""min_samples_leaf"": 5, ""max_features"": ""sqrt"", ""class_weight"": ""balanced"", ""max_samples"": null}",,,,,,5.0,sqrt,balanced,,,,
+rf,3,False,"{""max_depth"": null, ""min_samples_leaf"": 5, ""max_features"": ""sqrt"", ""class_weight"": ""balanced_subsample"", ""max_samples"": 0.5}",,,,,,5.0,sqrt,balanced_subsample,0.5,,,
+rf,4,False,"{""max_depth"": null, ""min_samples_leaf"": 10, ""max_features"": ""sqrt"", ""class_weight"": null, ""max_samples"": 0.5}",,,,,,10.0,sqrt,,0.5,,,
+rf,5,False,"{""max_depth"": null, ""min_samples_leaf"": 20, ""max_features"": 0.5, ""class_weight"": null, ""max_samples"": null}",,,,,,20.0,0.5,,,,,
+rf,6,False,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""max_features"": ""sqrt"", ""class_weight"": ""balanced_subsample"", ""max_samples"": 0.3}",,,8.0,,,20.0,sqrt,balanced_subsample,0.3,,,
+rf,7,False,"{""max_depth"": 8, ""min_samples_leaf"": 20, ""max_features"": ""log2"", ""class_weight"": ""balanced"", ""max_samples"": null}",,,8.0,,,20.0,log2,balanced,,,,
+rf,8,False,"{""max_depth"": 12, ""min_samples_leaf"": 1, ""max_features"": ""log2"", ""class_weight"": null, ""max_samples"": null}",,,12.0,,,1.0,log2,,,,,
+rf,9,False,"{""max_depth"": 12, ""min_samples_leaf"": 1, ""max_features"": 0.3, ""class_weight"": null, ""max_samples"": null}",,,12.0,,,1.0,0.3,,,,,
+rf,10,False,"{""max_depth"": 12, ""min_samples_leaf"": 10, ""max_features"": ""log2"", ""class_weight"": ""balanced"", ""max_samples"": 0.5}",,,12.0,,,10.0,log2,balanced,0.5,,,
+rf,11,False,"{""max_depth"": 12, ""min_samples_leaf"": 20, ""max_features"": 0.3, ""class_weight"": null, ""max_samples"": null}",,,12.0,,,20.0,0.3,,,,,
+rf,12,False,"{""max_depth"": 12, ""min_samples_leaf"": 50, ""max_features"": ""sqrt"", ""class_weight"": ""balanced"", ""max_samples"": 0.3}",,,12.0,,,50.0,sqrt,balanced,0.3,,,
+rf,13,False,"{""max_depth"": 12, ""min_samples_leaf"": 50, ""max_features"": 0.3, ""class_weight"": null, ""max_samples"": null}",,,12.0,,,50.0,0.3,,,,,
+rf,14,False,"{""max_depth"": 20, ""min_samples_leaf"": 1, ""max_features"": ""sqrt"", ""class_weight"": ""balanced"", ""max_samples"": 0.5}",,,20.0,,,1.0,sqrt,balanced,0.5,,,
+rf,15,False,"{""max_depth"": 20, ""min_samples_leaf"": 1, ""max_features"": ""sqrt"", ""class_weight"": ""balanced_subsample"", ""max_samples"": null}",,,20.0,,,1.0,sqrt,balanced_subsample,,,,
+rf,16,False,"{""max_depth"": 20, ""min_samples_leaf"": 1, ""max_features"": 0.5, ""class_weight"": null, ""max_samples"": 0.3}",,,20.0,,,1.0,0.5,,0.3,,,
+rf,17,False,"{""max_depth"": 20, ""min_samples_leaf"": 5, ""max_features"": ""sqrt"", ""class_weight"": ""balanced"", ""max_samples"": 0.3}",,,20.0,,,5.0,sqrt,balanced,0.3,,,
+rf,18,False,"{""max_depth"": 20, ""min_samples_leaf"": 5, ""max_features"": ""log2"", ""class_weight"": null, ""max_samples"": null}",,,20.0,,,5.0,log2,,,,,
+rf,19,False,"{""max_depth"": 20, ""min_samples_leaf"": 50, ""max_features"": ""sqrt"", ""class_weight"": ""balanced_subsample"", ""max_samples"": 0.3}",,,20.0,,,50.0,sqrt,balanced_subsample,0.3,,,
+lda,0,True,"{""solver"": ""svd"", ""shrinkage"": null, ""priors"": ""iguales""}",,,,,,,,,,svd,,iguales
+lda,1,False,"{""solver"": ""svd"", ""shrinkage"": null, ""priors"": ""empiricas""}",,,,,,,,,,svd,,empiricas
+lda,2,False,"{""solver"": ""lsqr"", ""shrinkage"": ""auto"", ""priors"": ""empiricas""}",,,,,,,,,,lsqr,auto,empiricas
+lda,3,False,"{""solver"": ""lsqr"", ""shrinkage"": ""auto"", ""priors"": ""iguales""}",,,,,,,,,,lsqr,auto,iguales
+lda,4,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.1, ""priors"": ""empiricas""}",,,,,,,,,,lsqr,0.1,empiricas
+lda,5,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.1, ""priors"": ""iguales""}",,,,,,,,,,lsqr,0.1,iguales
+lda,6,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.3, ""priors"": ""empiricas""}",,,,,,,,,,lsqr,0.3,empiricas
+lda,7,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.3, ""priors"": ""iguales""}",,,,,,,,,,lsqr,0.3,iguales
+lda,8,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.5, ""priors"": ""empiricas""}",,,,,,,,,,lsqr,0.5,empiricas
+lda,9,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.5, ""priors"": ""iguales""}",,,,,,,,,,lsqr,0.5,iguales
+lda,10,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.7, ""priors"": ""empiricas""}",,,,,,,,,,lsqr,0.7,empiricas
+lda,11,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.7, ""priors"": ""iguales""}",,,,,,,,,,lsqr,0.7,iguales
+lda,12,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.9, ""priors"": ""empiricas""}",,,,,,,,,,lsqr,0.9,empiricas
+lda,13,False,"{""solver"": ""lsqr"", ""shrinkage"": 0.9, ""priors"": ""iguales""}",,,,,,,,,,lsqr,0.9,iguales
