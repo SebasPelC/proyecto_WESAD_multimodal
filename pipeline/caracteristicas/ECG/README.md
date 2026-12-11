@@ -1,6 +1,6 @@
 # ECG de pecho
 
-`<nombre_del_script>.py` procesa la señal de electrocardiograma (ECG) del RespiBAN de los archivos `.pkl` en `datos/WESAD/` (15 sujetos válidos: `S2`–`S17`, sin `S1` ni `S12`) y genera `caracteristicas_ecg_wesad.csv`.
+`<Caracteristicas_EGC>.py` procesa la señal de electrocardiograma (ECG) del RespiBAN de los archivos `.pkl` en `datos/WESAD/` (15 sujetos válidos: `S2`–`S17`, sin `S1` ni `S12`) y genera `caracteristicas_ecg_wesad.csv`.
 
 ## Procesamiento
 
@@ -15,10 +15,8 @@
 
 ```bash
 pip install numpy pandas scipy matplotlib
-python <nombre_del_script>.py
+python <Caracteristicas_EGC>.py
 ```
-
-*(Asegúrate de apuntar `base_dir` en el script hacia la ruta de `datos/WESAD/` donde se encuentran los archivos `SX.pkl`.)*
 
 ## Salida
 
