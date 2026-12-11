@@ -104,17 +104,4 @@ La corrida completa tarda unas 8 h con 4 procesos. Opciones útiles: `--prueba` 
 
 ### Resultados oficiales
 
-[`evaluacion/resultados_definitivos/`](evaluacion/resultados_definitivos/) contiene la corrida oficial del 21 de noviembre de 2026 (Kaggle, 8.3 h, 4 procesos):
-
-| Archivo | Contenido |
-|---|---|
-| `REPORTE.md` | Reporte completo: controles, métricas, comparaciones, líneas base, SHAP y referencia de WESAD |
-| `resumen_metricas.csv` | Métricas por algoritmo y configuración, con dispersión entre semillas y entre sujetos |
-| `comparaciones_pareadas.csv` | Comparaciones entre algoritmos y entre configuraciones |
-| `metricas_por_sujeto*.csv` | Métricas por participante |
-| `matrices_confusion.csv` | Matrices de confusión |
-| `predicciones_modelos.csv.gz` | Probabilidad fuera de muestra de cada segmento, por modelo y repetición |
-| `shap_*.csv` | Importancia SHAP por característica, grupo y sujeto |
-| `lineas_base.csv` | Azar, clase mayoritaria y control de solo tiempo |
-| `config_usada.json`, `control.csv`, `log.txt` | Pre-registro, controles y registro de la corrida |
-| `figuras/` | F1 por sujeto y SHAP por algoritmo |
+[`evaluacion/resultados_definitivos/`](evaluacion/resultados_definitivos/) contiene la corrida oficial del 21 de noviembre de 2026 (Kaggle, 8.3 h, 4 procesos). Su [README](evaluacion/resultados_definitivos/README.md) agrupa los archivos según lo que se quiera consultar.
