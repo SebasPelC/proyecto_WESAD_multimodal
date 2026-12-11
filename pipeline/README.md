@@ -60,6 +60,12 @@ La salida tiene 121 852 segmentos con `sujeto`, `t_inicio`, `etiqueta`, `pureza`
 
 ## 3. Tabla común
 
+La tabla común es la salida de la fusión sin la columna `chest_scl_mean` (nivel tónico medio de la EDA), que se retiró después del análisis SHAP porque el modelo la usaba como un rasgo propio de cada persona y no como un cambio de estado:
+
+```bash
+python -c "import pandas as pd; pd.read_csv('EDA_ECG_RESP_pecho_fusion.csv').drop(columns='chest_scl_mean').to_csv('pipeline/tabla_comun/tabla_comun_EDA_ECG_RESP.csv', index=False)"
+```
+
 Va comprimida para no superar el límite recomendado de GitHub. Descomprima `tabla_comun_EDA_ECG_RESP.csv.gz` en la misma carpeta antes de usarla; el `.csv` descomprimido está en `.gitignore`.
 
 | Dato | Valor |

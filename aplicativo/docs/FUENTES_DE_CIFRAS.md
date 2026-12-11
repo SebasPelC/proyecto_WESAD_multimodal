@@ -7,7 +7,7 @@ Todas las cifras que muestra el aplicativo provienen de la corrida definitiva de
 | Qué | Ruta | Notas |
 |---|---|---|
 | Resultados oficiales | `pipeline/evaluacion/resultados_definitivos/` | Ver §1.1 |
-| Tabla de 31 características | `pipeline/tabla_comun/EDA_ECG_RESP_pecho_fusion_sin_scl.csv` (descomprimir el `.csv.gz`) | 121 852 filas. MD5 `b1c67baa45c6100e64c536f697ae42cc` |
+| Tabla de 31 características | `pipeline/tabla_comun/tabla_comun_EDA_ECG_RESP.csv` (descomprimir el `.csv.gz`) | 121 852 filas. MD5 `b1c67baa45c6100e64c536f697ae42cc` |
 | Señales crudas WESAD | `datos/WESAD/S{n}/S{n}.pkl` | S2–S17 sin S12. Solo para regenerar `data/senales` |
 
 ### 1.1 Archivos de `resultados_definitivos` que usa la app

@@ -1,6 +1,6 @@
 # Bitácoras por etapa
 
-Cada integrante documentó su trabajo en bitácoras por etapa, en formato IEEE.
+Cada integrante documentó su trabajo en bitácoras por etapa.
 
 | Carpeta | Integrante | Señal y algoritmo |
 |---|---|---|

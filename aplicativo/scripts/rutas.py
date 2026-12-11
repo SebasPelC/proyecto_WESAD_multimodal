@@ -11,7 +11,7 @@ RAIZ = APP.parent
 
 # --- Fuentes oficiales (docs/FUENTES_DE_CIFRAS.md §1) ---
 RESULTADOS = RAIZ / "pipeline" / "evaluacion" / "resultados_definitivos"
-TABLA_31 = RAIZ / "pipeline" / "tabla_comun" / "EDA_ECG_RESP_pecho_fusion_sin_scl.csv"
+TABLA_31 = RAIZ / "pipeline" / "tabla_comun" / "tabla_comun_EDA_ECG_RESP.csv"
 MD5_TABLA_31 = "b1c67baa45c6100e64c536f697ae42cc"
 WESAD = RAIZ / "datos" / "WESAD"
 
