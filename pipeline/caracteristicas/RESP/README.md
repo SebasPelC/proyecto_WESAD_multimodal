@@ -9,7 +9,7 @@ Desde la raíz del repositorio, con Python, NumPy, pandas y SciPy instalados:
 
 ```bash
 python -m pip install numpy pandas scipy
-python "pipeline/1. caracteristicas/RESP/extraccion_RESP.py" --datos datos/WESAD --salida WESAD_RESP_FINAL_PARA_MODELOS.csv
+python pipeline/caracteristicas/RESP/extraccion_RESP.py --datos datos/WESAD --salida WESAD_RESP_FINAL_PARA_MODELOS.csv
 ```
 Los archivos deben estar en `datos/WESAD/S2/S2.pkl`, etc. Se puede cambiar la ruta con `--datos` y probar un sujeto con `--sujetos S5`. No incluir los datos en GitHub. Cargar únicamente pickle de origen confiable.
 

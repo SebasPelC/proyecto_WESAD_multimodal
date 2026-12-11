@@ -96,7 +96,7 @@ Antes de entrenar, el script escribe `config_usada.json` con la configuración y
 
 ```bash
 python pipeline/evaluacion/comparacion_definitiva_loso.py \
-    --tabla pipeline/tabla_comun/EDA_ECG_RESP_pecho_fusion_sin_scl.csv \
+    --tabla pipeline/tabla_comun/tabla_comun_EDA_ECG_RESP.csv \
     --salida resultados_reproduccion --procesos 4
 ```
 
